@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+xgboost
+streamlit
+seaborn
+pillow
+matplotlib
+nbformat
